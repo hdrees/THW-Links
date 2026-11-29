@@ -145,7 +145,6 @@
 ## Entwicklung und Schnittstellen
 * [THW-Projekte (GitLab)](https://gitlab.com/tast-it/thw-projekte)
 * [THW Review Kit (KI-Skills zur Prüfung von Einsatzsoftware)](https://github.com/wattnpapa/thw-review-kit)
-* [THW-Dienststellen als JSON](https://git.ovcms.thw.de/git-api-aggregation/thw-dienststellen)
 * [THW-Dienststellen als JSON extended](https://gitlab.com/Manuel_Raven/dienststellen-scraper-extended)
 * [Synchronisierung zwischen Stein.APP und Divera 24/7](https://github.com/oscarminus/steinapi/)
 
