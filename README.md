@@ -129,6 +129,7 @@
 * [EGS Visualisierung](https://github.com/rwolke/thw-egs)
 * [EGS Betrachter](http://visualisierung.thw-egs.de/)
 * [EGS-Konstruktionen räumlich verstehen](https://egs3d.de/)
+* [EGS-Modelle im 3D-Drucker drucken](https://github.com/alfdecapo/EGS_Modell)
 
 ### Elektro
 * [Elektro Spannungsfall (THW-Tools)](https://elektro.thw-tools.de/)
