@@ -48,7 +48,7 @@
 * [Sichere Videokonferenz](https://sichere-videokonferenz.de/)
 
 ## Führung und Einsatz
-* [FuKS (Führungs- und Koordinierungssystem)](https://fuks.app/) ([Demo](https://demo.fuks.app/))
+* [FuKS (Führungs- und Koordinierungssystem)](https://fuks.app/)
 * [Einsatzauftrag lokal als PDF erstellen](https://einsatzauftrag.app/)
 * [Digitaler Einheiten-Erfassungsbogen](https://erfassungsbogen.app/)
 * [Führungsstellen-Status-Monitor (HTML-Datei)](https://github.com/goerdy/FuehrungsstellenStatusMonitor)
