@@ -138,6 +138,7 @@
 * [HERA - Helferverwaltungssystem für das THW](https://hera-ov.app/)
 * [Dokumentation stein.app](https://stein.app/api/api/doc/intro)
 * [THW Inventory](https://github.com/mziech/thw-inventory)
+* [OV-Voldemort - OV-Multitool als Home-Assistant-Add-on oder Docker](https://github.com/Lexorius/ov-voldemort)
 * [Bekleidungsrechner (THW-Tools)](https://thw-tools.de/clothing/)
 * [THW Adressbuch](https://thw-adressbuch.meldestein.de/#/)
 * [DFN-Terminplaner (Doodle-Alternative)](https://www.dfn.de/dienstleistungen/dfnterminplaner/)
