@@ -52,6 +52,7 @@
 * [Einsatzauftrag lokal als PDF erstellen](https://einsatzauftrag.app/)
 * [Digitaler Einheiten-Erfassungsbogen](https://erfassungsbogen.app/)
 * [Führungsstellen-Status-Monitor (HTML-Datei)](https://github.com/goerdy/FuehrungsstellenStatusMonitor)
+* [Taktische Uhr (HTML-Datei)](https://ov-cms.thw.de/fileadmin/user_upload/LVBW/GBIB/OUEB/THW_Taktische_Uhr.html)
 * [THW Funkrufnamen (THW-Tools)](https://thw-tools.de/funkrufnamen/)
 * [Taschenkarten-App TaKa](https://www.blafusel.de/computer/taka.html)
 * [Einsatzleiterwiki](https://einsatzleiterwiki.de/)
