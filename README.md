@@ -38,6 +38,7 @@
 * [Kartenkunde für Einsatz und Ausbildung](https://kartenkunde.app/)
 * [OSI26 - das Live-Online-Event](https://thw-unterweisung.de/)
 * [Spiel "Trainings-/Übungslage - Brand Newateak"](https://shop.zfbs.info/products/trainings-ubungslage-brand-newateak?variant=55154459443525)
+* [FüSim Digital - Führungssimulation für MANV und Großschadenslagen](https://github.com/hpi-sam/fuesim-digital)
 
 ## Unterricht gestalten
 * ['Simple Online Whiteboard' (Browser, *jeder* kann mitzeichnen)](https://r9.whiteboardfox.com/)
@@ -55,6 +56,7 @@
 * [Taktische Uhr (HTML-Datei)](https://ov-cms.thw.de/fileadmin/user_upload/LVBW/GBIB/OUEB/THW_Taktische_Uhr.html)
 * [THW Funkrufnamen (THW-Tools)](https://thw-tools.de/funkrufnamen/)
 * [Taschenkarten-App TaKa](https://www.blafusel.de/computer/taka.html)
+* [Volunexa - Windows-Programme für Lage, Führungsplanspiel und Dienstplanung (nur Downloads)](https://github.com/Benschyb/OWBN-Downloads)
 * [Einsatzleiterwiki](https://einsatzleiterwiki.de/)
 * Lagekarten
   * [Lagekarte.info](https://www.lagekarte.info/de/)
