@@ -84,7 +84,7 @@
 * [Geodatenzentrum des BKG](https://gdz.bkg.bund.de/index.php/default/)
 * [Geofabrik Tools](http://tools.geofabrik.de/)
 * [map.army](https://www.map.army/) (u.a. mit UTM-Gitter drucken)
-* [KWF-Rettungspunkte](https://lizmap.rettungspunkte-forst.de/index.php)
+* [KWF-Rettungspunkte](https://map.rettungspunkte-forst.de/)
 * [Karte der THW-Ortsverbände auf OpenStreetMap](https://thw.blafusel.de/)
 * [Geodaten-Sammlung](https://gitlab.com/hburkamp/mhp_tools/geodaten)
 
