@@ -56,6 +56,7 @@
 * [Taktische Uhr (HTML-Datei)](https://ov-cms.thw.de/fileadmin/user_upload/LVBW/GBIB/OUEB/THW_Taktische_Uhr.html)
 * [THW Funkrufnamen (THW-Tools)](https://thw-tools.de/funkrufnamen/)
 * [Taschenkarten-App TaKa](https://www.blafusel.de/computer/taka.html)
+* [THW Companion - Taschenkarten im Ortsverband erstellen und teilen (Konto nötig, nur THW-Angehörige)](https://thw-mcp.gkraft.de/ui)
 * [Volunexa - Windows-Programme für Lage, Führungsplanspiel und Dienstplanung (nur Downloads)](https://github.com/Benschyb/OWBN-Downloads)
 * [Einsatzleiterwiki](https://einsatzleiterwiki.de/)
 * Lagekarten
@@ -71,6 +72,7 @@
 * [Taktische Zeichen Vorlagen Generator von Tristan Lins](https://taktische-zeichen.org/)
 * [Taktische-Zeichen-drawio](https://github.com/MartinBoehmer/Taktische-Zeichen-drawio)
 * [Taktische Zeichen für Hilfsorganisationen als Java Bibliothek](https://github.com/liturner/Taktische-Zeichen-Java)
+* [Taktische Zeichen nach DV 102 als JavaScript-Bibliothek](https://github.com/phjardas/taktische-zeichen)
 * ["Taktische Zeichen" für Beleuchtung](https://gallery.proficad.com/schaltzeichen/hausinstallationen/leuchten)
 * [Taktische Zeichen Generator](https://gleaming-macaron-e718ad.netlify.app/)
 * [Taktische_Zeichen_Druckgenerator](https://github.com/Hopeman876/Taktische_Zeichen_Druckgenerator)
@@ -125,6 +127,7 @@
 * [Deich-Verteidigung](https://deich-verteidigung.de/)
 * [Rechenscheibe Deicherhöhung](https://webapps.iwa.de/preview/?id=35bea0c68e474904352b539d751d2483689edade9a25e&lang=de)
 * [Sandsackrechner](https://thwms.de/_v2/content/sandsackrechner/index.php)
+* [Pumpstreckenrechner - Druckverlust, Förderhöhe und Leistung berechnen](https://www.pumpstrecke.de/)
 
 ## Fachthemen
 
